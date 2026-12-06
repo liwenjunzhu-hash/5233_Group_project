@@ -1,0 +1,25 @@
+Package: mergeTrace
+Type: Package
+Title: Merge Data Frames with Missing-Value Provenance
+Version: 0.2.17
+Authors@R: c(
+    person("Daniel", "Guo", role = c("aut", "cre"), email = "danni.guo@utoronto.ca"),
+    person("Julie", "Zhu", role = "aut"),
+    person("Ruotong", "Cheng", role = "aut")
+    )
+Description: Combines multiple data frames using shared keys and explicit
+    one-to-one, one-to-many, many-to-one, or many-to-many relationships. It
+    distinguishes original missing values and unmatched source records, and
+    rejects missing expected source variables. Provides cell-level
+    provenance, original row references, row expansion reports, source coverage,
+    and summaries by source, variable, and time.
+    Uses base R and retains source-specific variables without coalescing them.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+NeedsCompilation: no
+Packaged: 2026-12-06 21:05:49 UTC; danielg
+Author: Daniel Guo [aut, cre],
+  Julie Zhu [aut],
+  Ruotong Cheng [aut]
+Maintainer: Daniel Guo <danni.guo@utoronto.ca>
